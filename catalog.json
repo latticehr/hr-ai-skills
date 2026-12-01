@@ -11,6 +11,22 @@
       "installCommand": "npx skills add latticehr/hr-ai-skills --skill ai-fluency-culture-starter-kit"
     },
     {
+      "name": "ai-fluency-for-my-role",
+      "description": "Help an employee (or a manager, for their own role) work out where AI helps in their own job, translate AI fluency competencies into examples for their role, self-assess honestly with evidence, list safe AI use cases, build a 30 to 90 day practice plan, turn it into a development goal, and keep an evidence log of what was verified and where judgment mattered. Use when someone asks \"what AI skills matter for my role\", wants an AI fluency growth plan, or wants credit for how well, not how often, they use AI. Written for the individual. HR teams building a company program should use AI Fluency Culture Starter Kit, and a broader skills plan is Skill Gap and Development Plan.",
+      "path": "skills/ai-fluency-for-my-role",
+      "sourceUrl": "https://github.com/latticehr/hr-ai-skills/tree/main/skills/ai-fluency-for-my-role",
+      "rawUrl": "https://raw.githubusercontent.com/latticehr/hr-ai-skills/main/skills/ai-fluency-for-my-role/SKILL.md",
+      "installCommand": "npx skills add latticehr/hr-ai-skills --skill ai-fluency-for-my-role"
+    },
+    {
+      "name": "ai-native-manager-practices",
+      "description": "Help a manager use AI well with their team while judgment, privacy and accountability stay theirs. Runs a pre-flight check before AI-assisted people tasks (stopping and routing to HR on pay, performance action, leave, discrimination, harassment or termination) and drafts team disclosure, team AI norms, a quarterly self-check, an AI practices playbook, a personal AI workflow write-up, a listening tour on team AI use, a delegation talking point and a weekly operating rhythm. Use when a manager is about to hand a review, feedback or 1:1 note to AI, or wants to set, model or hear about AI use on their team. Not the company-wide rollout.",
+      "path": "skills/ai-native-manager-practices",
+      "sourceUrl": "https://github.com/latticehr/hr-ai-skills/tree/main/skills/ai-native-manager-practices",
+      "rawUrl": "https://raw.githubusercontent.com/latticehr/hr-ai-skills/main/skills/ai-native-manager-practices/SKILL.md",
+      "installCommand": "npx skills add latticehr/hr-ai-skills --skill ai-native-manager-practices"
+    },
+    {
       "name": "change-announcement-playbook",
       "description": "Plan and draft the sequenced communications for a significant organizational change, a reorg, a leadership change or hard news. Builds the audience-by-audience plan so leaders, then managers, then employees hear in the right order, drafts the layered announcement and FAQ, the manager cascade pack and executive rehearsal notes, rehearses all-hands questions, drafts reduction scripts only after HR and legal sign off, and plans the follow-up communications. Use when someone is about to announce a change to the organization and needs the messages, order and owners. Not for deciding the change itself, for each manager's own team conversation, or for measuring how the change landed.",
       "path": "skills/change-announcement-playbook",
@@ -25,6 +41,14 @@
       "sourceUrl": "https://github.com/latticehr/hr-ai-skills/tree/main/skills/company-specific-manager-coach",
       "rawUrl": "https://raw.githubusercontent.com/latticehr/hr-ai-skills/main/skills/company-specific-manager-coach/SKILL.md",
       "installCommand": "npx skills add latticehr/hr-ai-skills --skill company-specific-manager-coach"
+    },
+    {
+      "name": "critical-role-transition-plan",
+      "description": "Plan the event-driven transition when the holder of a critical role is leaving, whether a planned retirement, an internal move, a resignation or a sudden departure. Drafts a phased timeline or a sudden-departure checklist, a coverage plan that gives every responsibility an owner, start date and backup, evidence-backed development focus for a successor the leadership has already named, a confidential communication sequence and a one-page checkpoint status. Use when a leader, HR partner or executive says a key role-holder is leaving and asks how to keep the work running. Not the standing succession program, which is the succession planning starter kit.",
+      "path": "skills/critical-role-transition-plan",
+      "sourceUrl": "https://github.com/latticehr/hr-ai-skills/tree/main/skills/critical-role-transition-plan",
+      "rawUrl": "https://raw.githubusercontent.com/latticehr/hr-ai-skills/main/skills/critical-role-transition-plan/SKILL.md",
+      "installCommand": "npx skills add latticehr/hr-ai-skills --skill critical-role-transition-plan"
     },
     {
       "name": "development-conversation-partner",
@@ -115,6 +139,14 @@
       "installCommand": "npx skills add latticehr/hr-ai-skills --skill manager-transition-brief"
     },
     {
+      "name": "monday-manager-briefing",
+      "description": "Give a manager a start-of-week read across their whole team in under one screen, covering each report's progress, blockers, wins and quiet signals in their own words, plus a short list of the items that need the manager's judgment (carry-over action items, blockers, past-due goals, open feedback requests, review timing). Drafts short feedback or praise and one talking point per upcoming 1:1 for approval. Use on a Monday, before a round of 1:1s, or during a review cycle. Not for preparing one 1:1 agenda, writing the manager's own update, or measuring workload.",
+      "path": "skills/monday-manager-briefing",
+      "sourceUrl": "https://github.com/latticehr/hr-ai-skills/tree/main/skills/monday-manager-briefing",
+      "rawUrl": "https://raw.githubusercontent.com/latticehr/hr-ai-skills/main/skills/monday-manager-briefing/SKILL.md",
+      "installCommand": "npx skills add latticehr/hr-ai-skills --skill monday-manager-briefing"
+    },
+    {
       "name": "new-hire-manager-brief",
       "description": "Prepare a manager for a new direct report's first week with one brief covering the expectations to set out loud, who the new hire should meet and why, and a dated first-week action checklist by owner. Use when a manager says someone is starting on their team soon, asks how to get ready for a new hire, or wants expectations, introductions and a first-week checklist. It does not build the 30/60/90 plan, pre-boarding message sequences or announcements.",
       "path": "skills/new-hire-manager-brief",
@@ -131,12 +163,36 @@
       "installCommand": "npx skills add latticehr/hr-ai-skills --skill new-manager-enablement"
     },
     {
+      "name": "onboarding-program-blueprint",
+      "description": "Design or overhaul a company-wide onboarding program for HR and People teams. Audits the current process, drafts a pre-boarding to day-90 blueprint with owners and timings, builds manager and buddy materials, an inclusion and remote addendum, a buddy shortlist and a first-week belonging checklist, and redlines the playbook from aggregate cohort themes. Use when an HR professional says onboarding is inconsistent across managers, a hiring surge is coming, remote hires feel like an afterthought, or they want to build or refresh the onboarding program. It is not one hire's plan, a manager's brief for one hire, or a new hire's own companion.",
+      "path": "skills/onboarding-program-blueprint",
+      "sourceUrl": "https://github.com/latticehr/hr-ai-skills/tree/main/skills/onboarding-program-blueprint",
+      "rawUrl": "https://raw.githubusercontent.com/latticehr/hr-ai-skills/main/skills/onboarding-program-blueprint/SKILL.md",
+      "installCommand": "npx skills add latticehr/hr-ai-skills --skill onboarding-program-blueprint"
+    },
+    {
       "name": "one-on-one-preparation",
       "description": "Prepare a focused, context-aware one-on-one agenda using goals, updates, feedback, prior meetings, and development context. Use before a recurring 1:1, growth conversation, performance discussion, or follow-up meeting.",
       "path": "skills/one-on-one-preparation",
       "sourceUrl": "https://github.com/latticehr/hr-ai-skills/tree/main/skills/one-on-one-preparation",
       "rawUrl": "https://raw.githubusercontent.com/latticehr/hr-ai-skills/main/skills/one-on-one-preparation/SKILL.md",
       "installCommand": "npx skills add latticehr/hr-ai-skills --skill one-on-one-preparation"
+    },
+    {
+      "name": "own-your-onboarding",
+      "description": "Help a new hire take ownership of their first 90 days with day-one prep, a self-introduction in their own voice, a personal 30/60/90 plan with optional goals, a stakeholder and meeting plan, first 1:1 questions, milestone feedback requests and an impact log for the 90-day or probation review. Use when someone says they just started, are about to start, or just transferred into a new role or team, or asks how to ramp quickly, make a good first impression or show impact early. Written for the new hire, not their manager. A manager preparing for a new report should use New Hire Manager Brief, and a manager building the plan for a report should use Personalized 30/60/90-Day Plan.",
+      "path": "skills/own-your-onboarding",
+      "sourceUrl": "https://github.com/latticehr/hr-ai-skills/tree/main/skills/own-your-onboarding",
+      "rawUrl": "https://raw.githubusercontent.com/latticehr/hr-ai-skills/main/skills/own-your-onboarding/SKILL.md",
+      "installCommand": "npx skills add latticehr/hr-ai-skills --skill own-your-onboarding"
+    },
+    {
+      "name": "people-strategy-builder",
+      "description": "Guide an HR or People leader from business priorities and last year's reflection to a one-page people strategy with three to five priorities, owners, measures and what to stop. Builds a diagnosis from aggregate data, a scored trend matrix, a stress-test log, leadership, board and all-hands narratives, People team OKRs and a mid-year pulse check. Use when someone says \"help me build next year's people strategy\", \"pulse-check our people plan\" or \"turn our engagement themes and trends into priorities\". Not a leadership signals brief, a headcount plan or a skills gap map.",
+      "path": "skills/people-strategy-builder",
+      "sourceUrl": "https://github.com/latticehr/hr-ai-skills/tree/main/skills/people-strategy-builder",
+      "rawUrl": "https://raw.githubusercontent.com/latticehr/hr-ai-skills/main/skills/people-strategy-builder/SKILL.md",
+      "installCommand": "npx skills add latticehr/hr-ai-skills --skill people-strategy-builder"
     },
     {
       "name": "performance-evidence-log",
@@ -171,6 +227,14 @@
       "installCommand": "npx skills add latticehr/hr-ai-skills --skill post-review-growth-plan"
     },
     {
+      "name": "program-and-policy-rollout-kit",
+      "description": "Plan, draft and close the loop on the rollout of an approved AI program or policy, or another approved people program or policy change. Builds a phased plan that avoids review cycles, a change narrative, audience messages with an FAQ, a communication calendar, manager talking points, help-desk answers, a policy publish and acknowledgement plan, an aggregate-only adoption pulse and the 30, 60 and 90 day \"what we heard, what we changed\" digests. Use when HR says an AI program or policy is approved and needs to be rolled out, or asks what to send next and how to show employees their feedback led to decisions. Not for designing the program, for announcing a reorg or leadership change, or for deciding what the policy says.",
+      "path": "skills/program-and-policy-rollout-kit",
+      "sourceUrl": "https://github.com/latticehr/hr-ai-skills/tree/main/skills/program-and-policy-rollout-kit",
+      "rawUrl": "https://raw.githubusercontent.com/latticehr/hr-ai-skills/main/skills/program-and-policy-rollout-kit/SKILL.md",
+      "installCommand": "npx skills add latticehr/hr-ai-skills --skill program-and-policy-rollout-kit"
+    },
+    {
       "name": "promotion-readiness-packet",
       "description": "Assemble the documented evidence for one person against their written next-level expectations and draft a manager-reviewed promotion case in the company's nomination format. Use when a manager is preparing a promotion nomination for a report, an employee is preparing their own case for their manager to review, a promotion window is approaching, or someone was told \"not yet\" and needs the evidence gaps named. It builds a case from documents. It never says whether someone should be promoted.",
       "path": "skills/promotion-readiness-packet",
@@ -201,6 +265,22 @@
       "sourceUrl": "https://github.com/latticehr/hr-ai-skills/tree/main/skills/skill-gap-and-development-plan",
       "rawUrl": "https://raw.githubusercontent.com/latticehr/hr-ai-skills/main/skills/skill-gap-and-development-plan/SKILL.md",
       "installCommand": "npx skills add latticehr/hr-ai-skills --skill skill-gap-and-development-plan"
+    },
+    {
+      "name": "succession-planning-starter-kit",
+      "description": "Guide an HR or executive owner from the first leadership request to a rolled-out succession planning program. Drafts the policy sized to the company, a critical-role rubric, evidence-based readiness tiers, confidentiality rules, an annual cadence with a quarterly health check, an aggregate-only equity check method, a module setup checklist, the leader rollout kit, a talent and succession metric set and a bias-interrupter kit for the next talent review. Use when someone says \"we need a succession plan\", \"write our succession policy\" or \"leadership wants continuity coverage for critical roles\". It designs the program. It never names, ranks or recommends successors.",
+      "path": "skills/succession-planning-starter-kit",
+      "sourceUrl": "https://github.com/latticehr/hr-ai-skills/tree/main/skills/succession-planning-starter-kit",
+      "rawUrl": "https://raw.githubusercontent.com/latticehr/hr-ai-skills/main/skills/succession-planning-starter-kit/SKILL.md",
+      "installCommand": "npx skills add latticehr/hr-ai-skills --skill succession-planning-starter-kit"
+    },
+    {
+      "name": "team-health-read",
+      "description": "Build a calm one-page read of your own team at month or quarter close from goals, 1:1s, updates, feedback and the roster, compared with the prior period, with a private audit of your own 1:1 cadence, a goal retro, and one or two supportive actions to choose. Patterns are team-level and evidence-cited, never a verdict on a person. Use on the first working day after a month or quarter closes, before a skip-level or quarterly business review, or when returning from leave and catching up on your team. Not a weekly briefing, not a workload check, not a per-person assessment.",
+      "path": "skills/team-health-read",
+      "sourceUrl": "https://github.com/latticehr/hr-ai-skills/tree/main/skills/team-health-read",
+      "rawUrl": "https://raw.githubusercontent.com/latticehr/hr-ai-skills/main/skills/team-health-read/SKILL.md",
+      "installCommand": "npx skills add latticehr/hr-ai-skills --skill team-health-read"
     },
     {
       "name": "team-skills-gap-map",
